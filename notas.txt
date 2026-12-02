@@ -1,3 +1,4 @@
 novo ficheiro
 editei este ficheiro
 linha 3 teste1
+linha 4 teste2
