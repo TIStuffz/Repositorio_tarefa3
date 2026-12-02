@@ -1,1 +1,2 @@
 novo ficheiro
+linha 3 teste2
